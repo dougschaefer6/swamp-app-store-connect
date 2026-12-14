@@ -19,3 +19,7 @@ labels:
   - rest
 models:
   - app-store-connect/app-store-connect.ts
+
+# Resolve models, workflows and skills relative to this manifest (repo-root layout).
+paths:
+  base: manifest
