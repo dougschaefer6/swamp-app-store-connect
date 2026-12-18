@@ -42,6 +42,8 @@ Every write defaults to a dry run. The `inviteUser` line above runs the lookups 
 
 ## Methods
 
+The methods split into reads (the list methods, `sync` and `testConnection`), dry-run-by-default writes against users and devices, and a guarded passthrough for anything the typed methods do not cover.
+
 | Method | What it does |
 | --- | --- |
 | `testConnection` | Signs a token and reads one team member |
